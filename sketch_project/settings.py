@@ -128,4 +128,4 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
 # Your Hugging Face API Token
-HF_API_TOKEN = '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'  # paste your token
+HF_API_TOKEN =  # paste your token
